@@ -2,7 +2,8 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/SorteioJusto.iml" filepath="$PROJECT_DIR$/.idea/SorteioJusto.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Logica Sorteio Java.iml" filepath="$PROJECT_DIR$/Logica Sorteio Java.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Projeto/Projeto.iml" filepath="$PROJECT_DIR$/Projeto/Projeto.iml" />
     </modules>
   </component>
 </project>

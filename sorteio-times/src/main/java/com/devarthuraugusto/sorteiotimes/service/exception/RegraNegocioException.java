@@ -1,5 +1,0 @@
-pubclic class Exceptions{
-
-
-
-}
