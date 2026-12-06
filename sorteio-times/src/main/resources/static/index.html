@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#112922">
+  <title>Sorteio Justo</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container">
+      <h1>Sorteio Justo</h1>
+      <p>Monte os times da sua próxima pelada.</p>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <form id="sorteio" class="panel" aria-labelledby="configuracao">
+      <fieldset id="campos">
+        <legend id="configuracao">Organizar pelada</legend>
+        <div class="settings">
+          <label>Modo de sorteio
+            <select id="modo" aria-describedby="modo-ajuda">
+              <option value="RANKEADO">Por rank</option>
+              <option value="ALEATORIO">Aleatório</option>
+            </select>
+          </label>
+          <label>Quantidade de times
+            <input id="quantidade" type="number" min="2" step="1" value="2" required>
+          </label>
+        </div>
+        <p id="modo-ajuda" class="hint"></p>
+
+        <div class="section-head">
+          <h2>Atletas</h2>
+          <button id="adicionar" type="button" class="secondary">+ Adicionar atleta</button>
+        </div>
+        <div id="atletas" class="players"></div>
+        <button id="sortear" class="primary" type="submit">Sortear times</button>
+      </fieldset>
+      <p id="erro" class="error" role="alert" hidden></p>
+    </form>
+
+    <section class="panel results" aria-labelledby="resultado-titulo">
+      <h2 id="resultado-titulo">Resultado</h2>
+      <p id="status" role="status">Os times aparecem aqui depois do sorteio.</p>
+      <div id="times"></div>
+    </section>
+  </main>
+
+  <template id="atleta">
+    <div class="player">
+      <input type="text" class="nome" placeholder="Nome do atleta" required>
+      <select class="rank">
+        <option value="">Rank</option>
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+        <option value="D">D</option>
+      </select>
+      <button type="button" class="remove">Remover</button>
+    </div>
+  </template>
+</body>
+</html>

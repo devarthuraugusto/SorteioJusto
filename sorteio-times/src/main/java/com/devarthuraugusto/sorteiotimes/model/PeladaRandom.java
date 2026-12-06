@@ -1,3 +1,5 @@
+package com.devarthuraugusto.sorteiotimes.model;
+
 import java.util.Collections;
 
 public class PeladaRandom extends Pelada {
@@ -10,6 +12,10 @@ public class PeladaRandom extends Pelada {
     public void sortear() {
 
         validarSorteio();
+
+        for (Time time : times) {
+            time.limparAtletas();
+        }
 
         Collections.shuffle(atletas);
 

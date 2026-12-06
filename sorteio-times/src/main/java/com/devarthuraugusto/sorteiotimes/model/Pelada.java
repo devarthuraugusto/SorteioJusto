@@ -1,3 +1,5 @@
+package com.devarthuraugusto.sorteiotimes.model;
+
 import java.time.LocalDateTime;
 import java.util.Collections;
 import java.util.LinkedList;
@@ -55,7 +57,6 @@ public abstract class Pelada {
         return times.size();
     }
 
-    ;
 
     public List<Atleta> getAtletas() {
         return Collections.unmodifiableList(atletas);

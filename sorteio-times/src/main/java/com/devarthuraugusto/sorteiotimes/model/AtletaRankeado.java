@@ -1,3 +1,5 @@
+package com.devarthuraugusto.sorteiotimes.model;
+
 import java.util.Objects;
 
 public class AtletaRankeado extends Atleta {
