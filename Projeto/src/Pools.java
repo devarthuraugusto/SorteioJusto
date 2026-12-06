@@ -1,3 +1,6 @@
+import com.devarthuraugusto.sorteiotimes.model.Atleta;
+import com.devarthuraugusto.sorteiotimes.model.AtletaRankeado;
+
 import java.util.ArrayList;
 import java.util.List;
 

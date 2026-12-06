@@ -1,3 +1,11 @@
+import com.devarthuraugusto.sorteiotimes.model.Atleta;
+import com.devarthuraugusto.sorteiotimes.model.AtletaRankeado;
+import com.devarthuraugusto.sorteiotimes.model.ERank;
+import com.devarthuraugusto.sorteiotimes.model.Pelada;
+import com.devarthuraugusto.sorteiotimes.model.PeladaJusta;
+import com.devarthuraugusto.sorteiotimes.model.PeladaRandom;
+import com.devarthuraugusto.sorteiotimes.model.Time;
+
 import java.util.Locale;
 
 public class SjApplication {

@@ -1,3 +1,5 @@
+package com.devarthuraugusto.sorteiotimes.model;
+
 public class Atleta {
 
     //region Attributes
